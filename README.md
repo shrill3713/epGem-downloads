@@ -6,7 +6,7 @@ This repository contains public downloads and release information only. The appl
 
 ## Availability
 
-The first Mac download is being prepared. Download only a published release from this repository; no installer is available until one has passed distribution checks.
+[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/latest/download/epGem-0.7-build13-mac-arm64.dmg). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
 
 ## Requirements
 
@@ -16,15 +16,15 @@ The first Mac download is being prepared. Download only a published release from
 
 ## Installation
 
-1. Open **Releases** and select a published version.
-2. Download its `epGem-…-mac-arm64.zip` and, optionally, `SHA256SUMS.txt`.
-3. Expand the ZIP and move the included application into Applications. The bundle may be named `EpubLib.app`; its product name is epGem.
+1. Open **Releases** and select a published version. The automatic “Source code” ZIP/tar.gz archives contain this repository’s documentation, not the application.
+2. Download its `epGem-…-mac-arm64.dmg` and, optionally, `SHA256SUMS.txt`.
+3. Open the DMG and drag **epGem** on the left onto **Applications** on the right. Eject the disk image, then open epGem from Applications.
 4. Try opening the application once. This download is **Developer ID signed but not notarized by Apple**, so macOS may block the first launch.
 5. If macOS says Apple cannot check the app, dismiss the alert, open **System Settings → Privacy & Security**, scroll to **Security**, and choose **Open Anyway** for EpubLib/epGem. Confirm **Open** and authenticate if asked. Do this only for the app you downloaded from this repository and trust.
 
 This creates an exception for this application; it does not turn off Gatekeeper. The option appears after an attempted launch and may be unavailable on managed Macs. If macOS reports malware, a revoked signature, or a damaged app, stop and contact support rather than treating that as the ordinary first-launch warning. See [Apple's opening instructions](https://support.apple.com/en-us/102445).
 
-To verify the download, place the ZIP and checksum file in the same folder and run `shasum -a 256 -c SHA256SUMS.txt` there.
+To verify the download, place the DMG and checksum file in the same folder and run `shasum -a 256 -c SHA256SUMS.txt` there.
 
 ## Updating
 
