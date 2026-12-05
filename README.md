@@ -1,12 +1,14 @@
 # epGem for Mac
 
+[English](README.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)
+
 epGem brings your EPUBs, PDFs, audio, and video together in a personal reading library.
 
 This repository contains public downloads and release information only. The application source is private.
 
 ## Availability
 
-[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/latest/download/epGem-0.7-build13-mac-arm64.dmg). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
+[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/latest/download/epGem-0.7-build13-mac-arm64.dmg). Read the [0.7 (13) release notes](RELEASE-NOTES-0.7-build13.md). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
 
 ## Requirements
 
