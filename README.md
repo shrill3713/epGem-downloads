@@ -8,7 +8,7 @@ This repository contains public downloads and release information only. The appl
 
 ## Availability
 
-[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/latest/download/epGem-0.7-build13-mac-arm64.dmg). Read the [0.7 (13) release notes](RELEASE-NOTES-0.7-build13.md). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
+[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build14/epGem-0.7-build14-mac-arm64.dmg). Read the [0.7 (14) release notes](RELEASE-NOTES-0.7-build14.md). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
 
 ## Requirements
 
@@ -22,13 +22,15 @@ This repository contains public downloads and release information only. The appl
 2. Download its `epGem-…-mac-arm64.dmg` and, optionally, `SHA256SUMS.txt`.
 3. Open the DMG and drag **epGem** on the left onto **Applications** on the right. Eject the disk image, then open epGem from Applications.
 4. Try opening the application once. This download is **Developer ID signed but not notarized by Apple**, so macOS may block the first launch.
-5. If macOS says Apple cannot check the app, dismiss the alert, open **System Settings → Privacy & Security**, scroll to **Security**, and choose **Open Anyway** for EpubLib/epGem. Confirm **Open** and authenticate if asked. Do this only for the app you downloaded from this repository and trust.
+5. If macOS says Apple cannot check the app, dismiss the alert, open **System Settings → Privacy & Security**, scroll to **Security**, and choose **Open Anyway** for epGem. Confirm **Open** and authenticate if asked. Do this only for the app you downloaded from this repository and trust.
 
 This creates an exception for this application; it does not turn off Gatekeeper. The option appears after an attempted launch and may be unavailable on managed Macs. If macOS reports malware, a revoked signature, or a damaged app, stop and contact support rather than treating that as the ordinary first-launch warning. See [Apple's opening instructions](https://support.apple.com/en-us/102445).
 
 To verify the download, place the DMG and checksum file in the same folder and run `shasum -a 256 -c SHA256SUMS.txt` there.
 
 ## Updating
+
+Check for a newer release in Settings or **epGem → About epGem**. The check shows progress and a result, including connection failures. When an update is available, open its GitHub release to download it.
 
 Updates are manual. Export a study backup from the current app, quit it, and replace the application in its existing installation location. Keep your app data; do not uninstall it with a cleanup tool. Launch the replacement and confirm your library and annotations remain available.
 
