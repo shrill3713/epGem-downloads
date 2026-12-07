@@ -8,7 +8,7 @@ epGem 将 EPUB、PDF、音频和视频整合到个人阅读资料库中。
 
 ## 下载
 
-[下载 epGem Mac 版](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build14/epGem-0.7-build14-mac-arm64.dmg)。请阅读 [0.7 (14) 发行说明](RELEASE-NOTES-0.7-build14.zh-Hans.md)，或在[发行页面](https://github.com/shrill3713/epGem-downloads/releases)查看版本信息和安装说明。
+[下载 epGem Mac 版](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build15/epGem-0.7-build15-mac-arm64.dmg)。请阅读 [0.7 (15) 发行说明](https://github.com/shrill3713/epGem-downloads/releases/tag/mac-v0.7-build15)，或在[发行页面](https://github.com/shrill3713/epGem-downloads/releases)查看版本信息和安装说明。
 
 ## 系统要求
 
@@ -30,9 +30,11 @@ epGem 将 EPUB、PDF、音频和视频整合到个人阅读资料库中。
 
 ## 更新
 
+**0.7 (15) 重要说明：** 此版本为 Mac 应用使用独立的 epGem 标识，并从新的空资料库开始。版本 13 和 14 的数据仍保留在原存储位置，不会自动载入。完成此次转换后，后续更新会保留新资料库，无需导出或重新导入。
+
 可在设置或 **epGem → 关于 epGem** 中检查新版。检查会显示进度和结果，包括网络连接失败的提示。有更新时，可打开发行页面下载。
 
-更新需手动安装。先从当前应用导出学习笔记备份，退出应用，然后在原安装位置替换应用。保留应用数据，不要使用清理工具卸载。启动新版本，确认资料库和批注仍可使用。
+更新需手动安装。退出 epGem，在原安装位置替换应用，然后重新打开。常规更新会保留资料库和批注，无需导出或重新导入。替换应用时请保留应用数据。
 
 ## 帮助
 
@@ -43,3 +45,13 @@ epGem 将 EPUB、PDF、音频和视频整合到个人阅读资料库中。
 - 支持邮箱：epgem.p6ksu@aleeas.com
 
 应用及捆绑的第三方组件保留各自的许可。在此发布安装包不代表公开应用源代码，也不授予开源许可。
+
+## 删除数据与卸载
+
+开始完整删除前，请先退出其他正在运行的 epGem 副本。
+
+**删除所选数据**会删除所选的当前资料库数据，保留设置和已保存的备份／导出存档。
+
+要卸载 Mac 应用及其本地数据，请先使用**设置 → 删除数据 → 删除所有本地数据并退出**，输入 `DELETE`，等待 epGem 退出，再将应用移到废纸篓。仅移到废纸篓会留下数据。删除失败时请重试；若中断，下次启动会继续。
+
+完整删除包括导入的副本、学习资料、历史记录、内部备份、设置、epGem 自有加密密钥、缓存和临时文件。SSD 上的原始源文件、外部导出文件、旧应用的资料库和系统备份不会被删除。这是本地文件删除，不保证取证级擦除。应用运行时可能存在可读工作副本；正常退出 Mac 应用时会清理工作文件，崩溃后的下次启动会清理残留。
