@@ -8,7 +8,7 @@ This repository contains public downloads and release information only. The appl
 
 ## Availability
 
-[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build14/epGem-0.7-build14-mac-arm64.dmg). Read the [0.7 (14) release notes](RELEASE-NOTES-0.7-build14.md). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
+[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build15/epGem-0.7-build15-mac-arm64.dmg). Read the [0.7 (15) release notes](https://github.com/shrill3713/epGem-downloads/releases/tag/mac-v0.7-build15). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
 
 ## Requirements
 
@@ -30,9 +30,11 @@ To verify the download, place the DMG and checksum file in the same folder and r
 
 ## Updating
 
+**Important for 0.7 (15):** This release gives the Mac app its own epGem identity and starts a new, empty library. Data from builds 13 and 14 remains untouched in the previous storage location and is not loaded automatically. Updates after this transition retain the new library without export or reimport.
+
 Check for a newer release in Settings or **epGem → About epGem**. The check shows progress and a result, including connection failures. When an update is available, open its GitHub release to download it.
 
-Updates are manual. Export a study backup from the current app, quit it, and replace the application in its existing installation location. Keep your app data; do not uninstall it with a cleanup tool. Launch the replacement and confirm your library and annotations remain available.
+Updates are manual. Quit epGem, replace the application in its existing installation location, and reopen it. Normal updates preserve your library and annotations; no export or reimport is required. Keep the app data when replacing the app.
 
 ## Help
 
@@ -43,3 +45,13 @@ Updates are manual. Export a study backup from the current app, quit it, and rep
 - Support email: epgem.p6ksu@aleeas.com
 
 The application and bundled third-party components retain their respective licenses; publishing an installer here does not publish the application source or grant an open-source license.
+
+## Deleting data and uninstalling
+
+Quit other running copies of epGem before starting full removal.
+
+**Delete Selected Data** removes the selected live library data; settings and saved backup/export archives remain.
+
+To remove this Mac app and its local data, use **Settings → Delete Data → Delete All Local Data and Quit**, type `DELETE`, and wait for epGem to quit. Then move epGem to the Trash. Dragging the app to the Trash alone leaves its data behind. If removal fails, use Retry; interrupted removal resumes at the next launch.
+
+Full removal includes imported copies, study data, history, internal backups, settings, epGem-owned encryption keys, caches and temporary files. Original source files on your SSD, externally saved exports, older apps’ libraries and system backups remain untouched. This is local file deletion, not a guarantee of forensic erasure. Readable working copies can exist while epGem runs; normal Mac quit clears working files, and the next launch sweeps crash leftovers.
