@@ -1,6 +1,6 @@
 # epGem Mac용
 
-[English](README.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)
+[English](../../README.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)
 
 epGem은 EPUB, PDF, 오디오와 동영상을 개인 독서 라이브러리에 모아 줍니다.
 
@@ -8,7 +8,7 @@ epGem은 EPUB, PDF, 오디오와 동영상을 개인 독서 라이브러리에 �
 
 ## 다운로드
 
-[epGem Mac용 다운로드](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build15/epGem-0.7-build15-mac-arm64.dmg). [0.7 (15) 릴리스 노트](https://github.com/shrill3713/epGem-downloads/releases/tag/mac-v0.7-build15) 또는 [릴리스 페이지](https://github.com/shrill3713/epGem-downloads/releases)에서 버전 정보와 설치 안내를 확인하세요.
+[epGem Mac용 다운로드](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build15/epGem-0.7-build15-mac-arm64.dmg). [0.7 (15) 릴리스 노트](../release-notes/mac-v0.7-build15.md) 또는 [릴리스 페이지](https://github.com/shrill3713/epGem-downloads/releases)에서 버전 정보와 설치 안내를 확인하세요.
 
 ## 요구 사항
 
