@@ -8,7 +8,7 @@ epGem は EPUB、PDF、音声、動画を個人の読書ライブラリにまと
 
 ## ダウンロード
 
-[epGem Mac 版をダウンロード](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build15/epGem-0.7-build15-mac-arm64.dmg)。[0.7 (15) のリリースノート](../release-notes/mac-v0.7-build15.md)、または[リリース一覧](https://github.com/shrill3713/epGem-downloads/releases)でバージョン情報とインストール手順を確認してください。
+[epGem Mac 版をダウンロード](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.8.1-build17/epGem-0.8.1-build17-mac-arm64.dmg)。[0.8.1 (17) のリリースノート](../release-notes/mac-v0.8.1-build17.md)、または[リリース一覧](https://github.com/shrill3713/epGem-downloads/releases)でバージョン情報とインストール手順を確認してください。
 
 ## 動作環境
 
@@ -30,7 +30,7 @@ epGem は EPUB、PDF、音声、動画を個人の読書ライブラリにまと
 
 ## 更新
 
-**0.7 (15) の重要なお知らせ：** このリリースでは Mac アプリに独立した epGem の識別子を使用し、新しい空のライブラリで開始します。ビルド 13 と 14 のデータは以前の保存場所にそのまま残り、自動では読み込まれません。この移行後の更新では、書き出しや再読み込みをせずに新しいライブラリが保持されます。
+ビルド 13 または 14 をお使いの場合は、アプリを置き換える前に[ビルド 15 のライブラリ移行に関する注意事項](../release-notes/mac-v0.7-build15.md)をお読みください。
 
 設定または **epGem → About epGem** で新しいリリースを確認できます。確認中の表示と結果に加え、接続に失敗した場合も通知します。更新がある場合は GitHub のリリースページからダウンロードしてください。
 

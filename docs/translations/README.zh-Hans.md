@@ -8,7 +8,7 @@ epGem 将 EPUB、PDF、音频和视频整合到个人阅读资料库中。
 
 ## 下载
 
-[下载 epGem Mac 版](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build15/epGem-0.7-build15-mac-arm64.dmg)。请阅读 [0.7 (15) 发行说明](../release-notes/mac-v0.7-build15.md)，或在[发行页面](https://github.com/shrill3713/epGem-downloads/releases)查看版本信息和安装说明。
+[下载 epGem Mac 版](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.8.1-build17/epGem-0.8.1-build17-mac-arm64.dmg)。请阅读 [0.8.1 (17) 发行说明](../release-notes/mac-v0.8.1-build17.md)，或在[发行页面](https://github.com/shrill3713/epGem-downloads/releases)查看版本信息和安装说明。
 
 ## 系统要求
 
@@ -30,7 +30,7 @@ epGem 将 EPUB、PDF、音频和视频整合到个人阅读资料库中。
 
 ## 更新
 
-**0.7 (15) 重要说明：** 此版本为 Mac 应用使用独立的 epGem 标识，并从新的空资料库开始。版本 13 和 14 的数据仍保留在原存储位置，不会自动载入。完成此次转换后，后续更新会保留新资料库，无需导出或重新导入。
+如果安装的是构建 13 或 14，请在替换应用之前阅读[构建 15 的资料库迁移说明](../release-notes/mac-v0.7-build15.md)。
 
 可在设置或 **epGem → 关于 epGem** 中检查新版。检查会显示进度和结果，包括网络连接失败的提示。有更新时，可打开发行页面下载。
 

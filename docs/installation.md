@@ -8,7 +8,7 @@ This repository contains public downloads and release information only. The appl
 
 ## Availability
 
-[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.7-build15/epGem-0.7-build15-mac-arm64.dmg). Read the [0.7 (15) release notes](release-notes/mac-v0.7-build15.md). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
+[Download epGem for Mac](https://github.com/shrill3713/epGem-downloads/releases/download/mac-v0.8.1-build17/epGem-0.8.1-build17-mac-arm64.dmg). Read the [0.8.1 (17) release notes](release-notes/mac-v0.8.1-build17.md). See [Releases](https://github.com/shrill3713/epGem-downloads/releases) for version information and installation instructions.
 
 ## Requirements
 
@@ -30,7 +30,7 @@ To verify the download, place the DMG and checksum file in the same folder and r
 
 ## Updating
 
-**Important for 0.7 (15):** This release gives the Mac app its own epGem identity and starts a new, empty library. Data from builds 13 and 14 remains untouched in the previous storage location and is not loaded automatically. Updates after this transition retain the new library without export or reimport.
+If your installed version is build 13 or 14, read the [build 15 library migration notes](release-notes/mac-v0.7-build15.md) before replacing the app.
 
 Check for a newer release in Settings or **epGem → About epGem**. The check shows progress and a result, including connection failures. When an update is available, open its GitHub release to download it.
 
